@@ -1,0 +1,28 @@
+{
+  "name": "opochaykari-bou-remotion",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "render": "remotion render src/remotion/index.ts Episode out/opochaykari-bou.mp4"
+  },
+  "dependencies": {
+    "@remotion/google-fonts": "^4.0.548",
+    "@remotion/player": "^4.0.548",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.548",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.7",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

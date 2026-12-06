@@ -1,0 +1,55 @@
+name: Render Episode (1080p + narration)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "audit/**"
+
+defaults:
+  run:
+    working-directory: project
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: project/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check narration audio present
+        run: |
+          ls -la public/narration.wav
+          file public/narration.wav || true
+
+      - name: Render full episode (18:43, 1080p, 30fps, Bengali narration)
+        run: npx remotion render Episode out/opochaykari-bou.mp4
+
+      - name: Upload render artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: opochaykari-bou-1080p
+          path: project/out/opochaykari-bou.mp4
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Publish to Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          TAG="render-$(date -u +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" project/out/opochaykari-bou.mp4 \
+            --title "Render $TAG" \
+            --notes "পূর্ণ রেন্ডার — ১০৮০p, ৩০fps, বাংলা ভয়েসওভার সহ। অডিট-ফিক্স সংস্করণ।"
