@@ -6,6 +6,9 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 // matching the original deployed build. public/narration.wav is copied next to it.
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
+  server: {
+    allowedHosts: true,
+  },
   build: {
     target: "es2020",
     outDir: "dist",
