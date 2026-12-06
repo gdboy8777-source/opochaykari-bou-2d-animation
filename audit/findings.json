@@ -1,0 +1,596 @@
+[
+  {
+    "sev": "medium",
+    "cat": "subtitle",
+    "scene": "-",
+    "msg": "13 units shorter than 0.8s (flash captions): #33(8f), #45(10f), #52(15f), #56(13f), #58(23f), #72(18f), #80(22f), #89(20f), #129(20f), #181(17f), #184(15f), #189(15f), #211(23f)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "1. open [0–2386]",
+    "msg": "\"ma\" walks 13.3px/frame between f=131→167 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "2. wedding [2386–2558]",
+    "msg": "\"jalal\" walks 26.7px/frame between f=2386→2434 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "2. wedding [2386–2558]",
+    "msg": "\"rehana\" walks 26.0px/frame between f=2386→2434 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "3. work [2558–3043]",
+    "msg": "\"jalal\" walks 12.7px/frame between f=2558→2660 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "3. work [2558–3043]",
+    "msg": "\"jalal\" talk target \"rehana\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "4. family [3043–3406]",
+    "msg": "\"jalal\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "4. family [3043–3406]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "4. family [3043–3406]",
+    "msg": "\"narrator\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "4. family [3043–3406]",
+    "msg": "\"woman1\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "4. family [3043–3406]",
+    "msg": "\"girl\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "5. ledger-kitchen [3406–3660]",
+    "msg": "\"rehana\" walks 25.2px/frame between f=3406→3454 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "5. ledger-kitchen [3406–3660]",
+    "msg": "\"rehana\" talk target \"jalal\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "6. wages [3660–4603]",
+    "msg": "\"jalal\" walks 16.4px/frame between f=3660→3732 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "7. kitchen [4603–6862]",
+    "msg": "\"rehana\" walks 15.7px/frame between f=4603→4687 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "7. kitchen [4603–6862]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "8. remit-a [6862–6997]",
+    "msg": "\"ma\" walks 23.3px/frame between f=6862→6898 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "9. remit-b [6997–7452]",
+    "msg": "\"nani\" talk target \"rehana\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "12. eid [10755–12035]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "12. eid [10755–12035]",
+    "msg": "\"narrator\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "12. eid [10755–12035]",
+    "msg": "\"girl\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "13. bazaar [12035–12133]",
+    "msg": "\"rehana\" walks 19.8px/frame between f=12035→12116 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "13. bazaar [12035–12133]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "13. bazaar [12035–12133]",
+    "msg": "\"rehana\" talk target \"ma\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "15. label [12246–13030]",
+    "msg": "\"jalal\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "16. bank [13030–13832]",
+    "msg": "\"jalal\" walks 24.2px/frame between f=13030→13090 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "16. bank [13030–13832]",
+    "msg": "\"rehana\" walks 14.6px/frame between f=13030→13108 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "17. passbook-keeper [13832–14488]",
+    "msg": "\"jalal\" walks 42.8px/frame between f=14426→14465 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "17. passbook-keeper [13832–14488]",
+    "msg": "\"jalal\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "camera",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "Camera key f=15063 shows beyond painted backdrop: rect x[627,2373] y[149,1131] → dark edges visible"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" key f=15099 is after scene end 15086 — dead key"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" walks 18.6px/frame between f=14488→14560 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" walks 39.4px/frame between f=15063→15099 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" walk ends at f=15099 after scene end 15086 — walk cycle unreachable"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "18. night-work [14488–15086]",
+    "msg": "\"jalal\" talk target \"rehana\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "20. accident [15729–16301]",
+    "msg": "\"man1\" key f=16374 is after scene end 16301 — dead key"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "20. accident [15729–16301]",
+    "msg": "\"man1\" walks 29.8px/frame between f=16079→16135 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "20. accident [15729–16301]",
+    "msg": "\"man2\" key f=16374 is after scene end 16301 — dead key"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "21. hospital [16301–18765]",
+    "msg": "\"doctor\" walks 28.1px/frame between f=16301→16343 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "22. discovery [18765–22752]",
+    "msg": "\"ma\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "22. discovery [18765–22752]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "22. discovery [18765–22752]",
+    "msg": "\"sohel\" walks 25.2px/frame between f=18765→18807 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "22. discovery [18765–22752]",
+    "msg": "\"narrator\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "23. bedside [22752–26017]",
+    "msg": "\"rehana\" overlapping R-hand poses: f22837–25978 (reach) vs f23726–24125 (undefined) → abrupt pose jump mid-overlap"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "23. bedside [22752–26017]",
+    "msg": "\"rehana\" overlapping R-hand poses: f22837–25978 (reach) vs f25436–25470 (undefined) → abrupt pose jump mid-overlap"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "24. bank-draw [26017–26316]",
+    "msg": "\"rehana\" walks 18.2px/frame between f=26017→26095 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "24. bank-draw [26017–26316]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "26. ma-alone [26420–27033]",
+    "msg": "\"ma\" gaze window f 26979–27041 extends beyond scene end 27033"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "27. home-again [27033–29505]",
+    "msg": "\"jalal\" walks 18.1px/frame between f=27033→27105 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "27. home-again [27033–29505]",
+    "msg": "\"jalal\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "27. home-again [27033–29505]",
+    "msg": "\"rehana\" walks 18.6px/frame between f=27033→27123 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "27. home-again [27033–29505]",
+    "msg": "\"rehana\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "27. home-again [27033–29505]",
+    "msg": "\"girl\" LAST key has walk:true — walk flag belongs on destination key of a segment; on final key it does nothing"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "28. two-books [29505–31080]",
+    "msg": "\"narrator\" walks 14.6px/frame between f=30322→30430 — likely too fast (teleport-y)"
+  },
+  {
+    "sev": "medium",
+    "cat": "actor",
+    "scene": "29. reflection [31080–33703]",
+    "msg": "\"rehana\" talk target \"narrator\" not in scene → default gaze falls back to offset position"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "1. open",
+    "msg": "\"sohel\" key f=0 x=-420 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "1. open",
+    "msg": "\"sohel\" key f=621 x=-420 outside camera view (cam cx=963, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "2. wedding",
+    "msg": "\"jalal\" key f=2386 x=-420 outside camera view (cam cx=960, z=1.05) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "2. wedding",
+    "msg": "\"rehana\" key f=2386 x=2340 outside camera view (cam cx=960, z=1.05) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "3. work",
+    "msg": "\"jalal\" key f=2558 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "4. family",
+    "msg": "\"girl\" key f=3043 x=2340 outside camera view (cam cx=960, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "5. ledger-kitchen",
+    "msg": "\"rehana\" key f=3406 x=2340 outside camera view (cam cx=1000, z=1.05) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "6. wages",
+    "msg": "\"jalal\" key f=3660 x=-420 outside camera view (cam cx=960, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "7. kitchen",
+    "msg": "\"rehana\" key f=4603 x=-420 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "7. kitchen",
+    "msg": "\"ma\" key f=4603 x=2340 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "8. remit-a",
+    "msg": "\"ma\" key f=6862 x=2340 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "10. remit-c",
+    "msg": "\"ma\" key f=7452 x=2340 outside camera view (cam cx=960, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "10. remit-c",
+    "msg": "\"ma\" key f=7644 x=2340 outside camera view (cam cx=1212, z=1.16) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "11. night-talk",
+    "msg": "\"jalal\" key f=8977 x=2340 outside camera view (cam cx=1100, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "12. eid",
+    "msg": "\"narrator\" key f=10755 x=2340 outside camera view (cam cx=960, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "12. eid",
+    "msg": "\"girl\" key f=10755 x=2340 outside camera view (cam cx=960, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "13. bazaar",
+    "msg": "\"rehana\" key f=12035 x=-420 outside camera view (cam cx=760, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "15. label",
+    "msg": "\"jalal\" key f=12246 x=-420 outside camera view (cam cx=1050, z=1.05) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "16. bank",
+    "msg": "\"jalal\" key f=13030 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "16. bank",
+    "msg": "\"rehana\" key f=13030 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "18. night-work",
+    "msg": "\"jalal\" key f=14488 x=-420 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"jalal\" key f=15729 x=-2000 outside camera view (cam cx=800, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"jalal\" key f=16084 x=-2000 outside camera view (cam cx=1099, z=1.37) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"jalal\" key f=16280 x=2412.8484284402634 outside camera view (cam cx=1358, z=1.11) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"jalal\" key f=16284 x=2538.3055580011824 outside camera view (cam cx=1376, z=1.11) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"jalal\" key f=16288 x=2598.9472625051885 outside camera view (cam cx=1389, z=1.10) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"man1\" key f=16079 x=-420 outside camera view (cam cx=1081, z=1.37) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "20. accident",
+    "msg": "\"man2\" key f=16079 x=2340 outside camera view (cam cx=1081, z=1.37) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "21. hospital",
+    "msg": "\"doctor\" key f=16301 x=-420 outside camera view (cam cx=1000, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "22. discovery",
+    "msg": "\"sohel\" key f=18765 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "24. bank-draw",
+    "msg": "\"rehana\" key f=26017 x=-420 outside camera view (cam cx=1000, z=1.05) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "27. home-again",
+    "msg": "\"jalal\" key f=27033 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "27. home-again",
+    "msg": "\"rehana\" key f=27033 x=-420 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "27. home-again",
+    "msg": "\"girl\" key f=27033 x=2340 outside camera view (cam cx=900, z=1.00) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "blocking",
+    "scene": "28. two-books",
+    "msg": "\"narrator\" key f=30322 x=2340 outside camera view (cam cx=700, z=1.25) — check staging"
+  },
+  {
+    "sev": "low",
+    "cat": "timeline",
+    "scene": "25. treatment",
+    "msg": "1.4s of 3.5s scene has no speech (40% dead air)"
+  },
+  {
+    "sev": "info",
+    "cat": "meta",
+    "scene": "-",
+    "msg": "Scenes: 29, Units: 226, Total frames: 33703 (18.7 min @ 30fps), env string len: 33703"
+  },
+  {
+    "sev": "info",
+    "cat": "subtitle",
+    "scene": "-",
+    "msg": "Tail silence: last unit ends 33630, video ends 33703 (2.4s)"
+  },
+  {
+    "sev": "info",
+    "cat": "attribution",
+    "scene": "-",
+    "msg": "56 dialogue units; 0 without Gh entry (no lip-sync/bubble)"
+  },
+  {
+    "sev": "info",
+    "cat": "letter",
+    "scene": "-",
+    "msg": "Letter units: 151,152,153,154,155,156,157 (frames 20892–21902); NR() clamps letterUnit to 151–157"
+  },
+  {
+    "sev": "info",
+    "cat": "camera",
+    "scene": "1. open [0–2386]",
+    "msg": "Camera holds last pose for last 8.9s of scene (static shot)"
+  },
+  {
+    "sev": "info",
+    "cat": "actor",
+    "scene": "22. discovery [18765–22752]",
+    "msg": "\"ma\" single walk segment lasts 26.1s"
+  },
+  {
+    "sev": "info",
+    "cat": "sfx",
+    "scene": "-",
+    "msg": "SFX cues used: door×11, paper×9, cloth×5, hen×8, metal×3, zap×1, pot×2, notes×8, thud×2, cough×3, stamp×3, bike×3, horn×1, skid×1, crash×1, monitor×4"
+  }
+]
